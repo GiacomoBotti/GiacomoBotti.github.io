@@ -1,8 +1,8 @@
 ---
 layout: page
 permalink: /documentation/
-title: Docu
-description: Websites containing the documentations of some of my codes
+title: Code
+description: Websites containing some of my codes
 nav: true
 nav_order: 7
 ---
@@ -27,3 +27,9 @@ I collaborated with Giacomo Mandelli (Politecnico di Milano) in the creation of 
 With Sophya Garashchuk, we created a Fortran code that uses the Augmented Correlated Gaussian to approximate quantum dynamics. You can find the documentation here:
 
 [DoubleWell](https://doublewell.readthedocs.io/en/latest/)
+
+## VecMol: Vector Molecular Graphics
+
+Tired of using PNGs snapshots of your molecule in your vector figure? You can try:
+
+[VecMol](https://github.com/GiacomoBotti/VecMol)
